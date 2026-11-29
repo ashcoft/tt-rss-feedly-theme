@@ -1,3 +1,9 @@
+## [4.7.6](https://github.com/ashcoft/tt-rss-feedly-theme/compare/v4.7.5...v4.7.6) (2026-11-29)
+
+### Bug Fixes
+
+* **security:** autofix 3rd party Github Actions should be pinned ([14b3a00](https://github.com/ashcoft/tt-rss-feedly-theme/commit/14b3a00ebfae6e0195abd28565729090392b7bc0))
+
 ## [4.7.5](https://github.com/ashcoft/tt-rss-feedly-theme/compare/v4.7.4...v4.7.5) (2026-11-29)
 
 ### Bug Fixes
