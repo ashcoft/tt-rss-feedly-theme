@@ -1,3 +1,9 @@
+## [4.7.5](https://github.com/ashcoft/tt-rss-feedly-theme/compare/v4.7.4...v4.7.5) (2026-11-29)
+
+### Bug Fixes
+
+* **security:** autofix Overly Broad Permissions in GitHub Actions Workflows is risky ([17461f0](https://github.com/ashcoft/tt-rss-feedly-theme/commit/17461f03075be7c5a2b76901cc01b330d54639ed))
+
 ## [4.7.4](https://github.com/ashcoft/tt-rss-feedly-theme/compare/v4.7.3...v4.7.4) (2026-11-22)
 
 ### Bug Fixes
