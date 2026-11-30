@@ -1,0 +1,26 @@
+workflows:
+  test:
+    name: Test
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    triggering:
+      events:
+        - push
+        - pull_request
+      branch_patterns:
+        - pattern: main
+          include: true
+          source: true
+      cancel_previous_builds: true
+    cache:
+      cache_paths:
+        - $CM_BUILD_DIR/node_modules
+    scripts:
+      - name: Install dependencies
+        script: |
+          npm install -g pnpm@12.23.0
+          pnpm install --frozen-lockfile
+      - name: Run checks
+        script: |
+          pnpm run build
+          pnpm run lint
