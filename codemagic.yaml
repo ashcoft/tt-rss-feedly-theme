@@ -10,17 +10,20 @@ workflows:
       branch_patterns:
         - pattern: main
           include: true
-          source: true
+          source: false
       cancel_previous_builds: true
     cache:
       cache_paths:
-        - $CM_BUILD_DIR/node_modules
+        - $CM_BUILD_DIR/.pnpm-store
     scripts:
       - name: Install dependencies
         script: |
+          set -e
           npm install -g pnpm@12.23.0
+          pnpm config set store-dir "$CM_BUILD_DIR/.pnpm-store"
           pnpm install --frozen-lockfile
-      - name: Run checks
+      - name: Build and lint
         script: |
+          set -e
           pnpm run build
           pnpm run lint
