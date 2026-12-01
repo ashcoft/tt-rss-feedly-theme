@@ -1,8 +1,8 @@
 diff --git a/dist/commonjs/index.js b/dist/commonjs/index.js
-index 2d2a2f8..de2b894 100644
+index 8e1a2b9..f494df4 100644
 --- a/dist/commonjs/index.js
 +++ b/dist/commonjs/index.js
-@@ -1881,4 +1881,16 @@ Object.defineProperty(exports, "unescape", { enumerable: true, get: function ()
+@@ -1879,4 +1879,16 @@ Object.defineProperty(exports, "unescape", { enumerable: true, get: function ()
  exports.minimatch.Minimatch = Minimatch;
  exports.minimatch.escape = escape_js_1.escape;
  exports.minimatch.unescape = unescape_js_1.unescape;
@@ -21,10 +21,10 @@ index 2d2a2f8..de2b894 100644
  //# sourceMappingURL=index.js.map
 \ No newline at end of file
 diff --git a/dist/esm/index.js b/dist/esm/index.js
-index f8d6270..9d23a11 100644
+index f764d44..527f7d5 100644
 --- a/dist/esm/index.js
 +++ b/dist/esm/index.js
-@@ -1870,4 +1870,14 @@ export { unescape } from './unescape.js';
+@@ -1868,4 +1868,14 @@ export { unescape } from './unescape.js';
  minimatch.Minimatch = Minimatch;
  minimatch.escape = escape;
  minimatch.unescape = unescape;
