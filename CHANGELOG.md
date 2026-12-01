@@ -1,3 +1,9 @@
+## [4.7.7](https://github.com/ashcoft/tt-rss-feedly-theme/compare/v4.7.6...v4.7.7) (2026-12-01)
+
+### Bug Fixes
+
+* update minimatch patch and lockfile for 11.0.10 ([e38017d](https://github.com/ashcoft/tt-rss-feedly-theme/commit/e38017dd133958b05662d7a6548e85610fef4414))
+
 ## [4.7.6](https://github.com/ashcoft/tt-rss-feedly-theme/compare/v4.7.5...v4.7.6) (2026-11-29)
 
 ### Bug Fixes
