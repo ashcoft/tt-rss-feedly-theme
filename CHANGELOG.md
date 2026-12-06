@@ -1,3 +1,9 @@
+## [4.7.8](https://github.com/ashcoft/tt-rss-feedly-theme/compare/v4.7.7...v4.7.8) (2026-12-06)
+
+### Bug Fixes
+
+* **deps:** drop the vulnerable glob 6 by replacing foreach-cli ([9887204](https://github.com/ashcoft/tt-rss-feedly-theme/commit/9887204e732a0d1d5a4987d3edaf28c28d0f77bb)), closes [#125](https://github.com/ashcoft/tt-rss-feedly-theme/issues/125)
+
 ## [4.7.7](https://github.com/ashcoft/tt-rss-feedly-theme/compare/v4.7.6...v4.7.7) (2026-12-01)
 
 ### Bug Fixes
