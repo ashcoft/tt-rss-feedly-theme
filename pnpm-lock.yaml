@@ -220,7 +220,7 @@ importers:
         version: 9.3.1
       glob:
         specifier: ^15.0.0
-        version: 15.0.0
+        version: 15.0.2
       husky:
         specifier: ^9.0.0
         version: 9.1.7
@@ -1038,8 +1038,8 @@ packages:
     resolution: {integrity: sha512-AOIgSQCepiJYwP3ARnGx+5VnTu2HBYdzbGP45eLw1vr3zB3vZLeyed1sC9hnbcOc9/SrMyM5RPQrkGz4aS9Zow==}
     engines: {node: '>= 6'}
 
-  glob@15.0.0:
-    resolution: {integrity: sha512-tiRK5MxAsWTadBLU7T3r2hanLM785BdqH9cfQ9wSTQNU+yULR5gTNiHjB1jpp88qIbX1U+rdrCUXhNv9A2G91g==}
+  glob@15.0.2:
+    resolution: {integrity: sha512-/1BMdVXr0J+N1dQKcx8Nj7gHaJxXNAGwlqzrXigELQiILxcVpA40s7UhFB42DBafzHnqOZTPJ955/Gf308xKjA==}
     engines: {node: 20 || >=22}
 
   graceful-fs@4.2.10:
@@ -3197,7 +3197,7 @@ snapshots:
     dependencies:
       is-glob: 4.0.3
 
-  glob@15.0.0:
+  glob@15.0.2:
     dependencies:
       minimatch: 11.0.10(patch_hash=e7f36de94181294afa8eb167db8c7a8702675b38310d75ebfeb458071f847e81)
       path-scurry: 4.1.0
