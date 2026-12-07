@@ -19,6 +19,7 @@ minimumReleaseAgeExclude:
   - stylelint-config-property-sort-order-smacss@11.3.0
   - stylelint-config-property-sort-order-smacss@12.0.0
   - minimatch@11.0.10
+  - glob@15.0.2
   - lint-staged@17.6.2
   - lint-staged@17.6.3
   - lint-staged@17.7.0
