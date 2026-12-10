@@ -1,3 +1,9 @@
+## [4.7.9](https://github.com/ashcoft/tt-rss-feedly-theme/compare/v4.7.8...v4.7.9) (2026-12-10)
+
+### Bug Fixes
+
+* **deps:** carry the minimatch patch to 11.0.12 ([34e6242](https://github.com/ashcoft/tt-rss-feedly-theme/commit/34e62423c57b21117ac3931f471f7aeef9110edd))
+
 ## [4.7.8](https://github.com/ashcoft/tt-rss-feedly-theme/compare/v4.7.7...v4.7.8) (2026-12-06)
 
 ### Bug Fixes
