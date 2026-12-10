@@ -38,4 +38,4 @@ minimumReleaseAgeExclude:
 allowBuilds:
   nx: true
 patchedDependencies:
-  minimatch@11.0.10: patches/minimatch@11.0.10.patch
+  minimatch@11.0.12: patches/minimatch@11.0.12.patch
