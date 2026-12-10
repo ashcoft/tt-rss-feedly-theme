@@ -1,6 +1,6 @@
 # Feedly theme for Tiny Tiny RSS
 
-[![Release v4.7.8](https://img.shields.io/badge/Release-v4.7.8-blue)](https://github.com/ashcoft/tt-rss-feedly-theme/releases)
+[![Latest Release](https://img.shields.io/github/v/release/ashcoft/tt-rss-feedly-theme)](https://github.com/ashcoft/tt-rss-feedly-theme/releases)
 [![Download ZIP](https://img.shields.io/badge/Download-ZIP-orange)](https://github.com/ashcoft/tt-rss-feedly-theme/releases/download/v4.7.8/feedly-theme-4.7.8.zip)
 [![Download TAR.GZ](https://img.shields.io/badge/Download-TAR.GZ-green)](https://github.com/ashcoft/tt-rss-feedly-theme/releases/download/v4.7.8/feedly-theme-4.7.8.tar.gz)
 
