@@ -123,6 +123,48 @@
     text-align: left !important;
   }
 });
+
+// -----------------------------------------------------------------------------
+// mobile article panel
+// -----------------------------------------------------------------------------
+// Core covers the whole screen with the reading pane below 900px. Keep it in the
+// flex column instead, so it docks directly below the headline list: the list
+// keeps the upper part of the window, the article the lower part, and neither
+// scrolls the other away. The article header sticks to the top of the pane.
+@media (max-width: 900px) {
+  @pane-height: ~"var(--article-pane-height, min(50vh, 520px))";
+
+  body.ttrss_main .content-body > .content {
+    flex: 1 1 auto;
+    min-height: 0;
+  }
+
+  body.ttrss_main .content-body > .article-panel {
+    position: static !important;
+    inset: auto !important;
+    z-index: auto;
+    flex: 0 0 auto !important;
+    box-sizing: border-box;
+    width: auto !important;
+    max-width: none;
+    height: @pane-height;
+    min-height: 180px;
+    border-top: 1px solid @border-default;
+    border-radius: 0;
+    padding-bottom: env(safe-area-inset-bottom, 0);
+    background-color: rgb(var(--v-theme-surface, 255 255 255));
+    box-shadow: none;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  body.ttrss_main .article-panel .header {
+    position: sticky;
+    z-index: 1;
+    top: 0;
+    background-color: rgb(var(--v-theme-surface, 255 255 255));
+  }
+}
 .media(0, sm, {
   :root {
     --content-spacing: 10px;

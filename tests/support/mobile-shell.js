@@ -154,6 +154,7 @@ module.exports = {
   buildShell,
   initShell,
   readLayout,
+  readSheet,
   toggleFeedsHolder,
   translateX,
 };

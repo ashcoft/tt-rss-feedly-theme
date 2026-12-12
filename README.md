@@ -44,6 +44,8 @@ You can configure fonts and spacing using the _Customize_ button in TT-RSS setti
   --base-spacing: 45px;
   --font-size-post: 16px;
   --reading-width: 45;
+  /* height of the article pane docked below the list on phones */
+  --article-pane-height: min(50vh, 520px);
 }
 ```
 
