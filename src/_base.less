@@ -141,20 +141,20 @@
 
   body.ttrss_main .content-body > .article-panel {
     position: static !important;
-    inset: auto !important;
     z-index: auto;
-    flex: 0 0 auto !important;
     box-sizing: border-box;
+    flex: 0 0 auto !important;
     width: auto !important;
     max-width: none;
     height: @pane-height;
     min-height: 180px;
+    padding-bottom: env(safe-area-inset-bottom, 0);
+    overflow-y: auto;
     border-top: 1px solid @border-default;
     border-radius: 0;
-    padding-bottom: env(safe-area-inset-bottom, 0);
     background-color: rgb(var(--v-theme-surface, 255 255 255));
     box-shadow: none;
-    overflow-y: auto;
+    inset: auto !important;
     overscroll-behavior: contain;
   }
 
