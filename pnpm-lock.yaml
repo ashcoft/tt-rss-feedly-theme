@@ -188,7 +188,7 @@ overrides:
   shell-quote: '>=1.11.0 <2'
   source-map-js: '>=1.2.2 <2'
   brace-expansion: '>=1.1.21 <6'
-  nx>minimatch: 11.0.12
+  nx>minimatch: 11.0.13
 
 patchedDependencies:
   minimatch@11.0.12: e7f36de94181294afa8eb167db8c7a8702675b38310d75ebfeb458071f847e81
@@ -1439,6 +1439,10 @@ packages:
 
   minimatch@11.0.12:
     resolution: {integrity: sha512-dGyog28vhmnAFXZovYZ1g2HRZoWBXiVSkNSttBGkPU/1u33JN7ZX/iY+xsXbrDcTkkFfeG9kLrJ89IuHZvoxRg==}
+    engines: {node: 20 || >=22}
+
+  minimatch@11.0.13:
+    resolution: {integrity: sha512-TWcAlkmh2ownNpGJH476QHAIPg4OOf/tp1RsGS6xsvdc9xmrhRvImOZamqTrcW6z22e/DAuMnGwGPS0loIE88w==}
     engines: {node: 20 || >=22}
 
   minimist@1.2.8:
@@ -3524,6 +3528,11 @@ snapshots:
       '@isaacs/nonrecursive-glob-match': 1.1.0
       brace-expansion: 5.0.12
 
+  minimatch@11.0.13:
+    dependencies:
+      '@isaacs/nonrecursive-glob-match': 1.1.0
+      brace-expansion: 5.0.12
+
   minimist@1.2.8: {}
 
   ms@2.0.0:
@@ -3663,7 +3672,7 @@ snapshots:
       lines-and-columns: 2.0.3
       log-symbols: 4.1.0
       mimic-fn: 2.1.0
-      minimatch: 11.0.12(patch_hash=e7f36de94181294afa8eb167db8c7a8702675b38310d75ebfeb458071f847e81)
+      minimatch: 11.0.13
       minimist: 1.2.8
       npm-run-path: 4.0.1
       once: 1.4.0
