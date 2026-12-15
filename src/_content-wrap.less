@@ -938,3 +938,27 @@
     content: "\2014\a0";
   }
 }
+
+// ---------------------------------------------------------------------------
+// Keep the reading-pane toolbar flush under the main toolbar on phones
+// ---------------------------------------------------------------------------
+// The core Vue app docks the article pane directly below the header on narrow
+// screens. Themes loaded after the core CSS can still reintroduce spacing via
+// id-qualified selectors, which shows up as a gap above the article toolbar.
+@media (max-width: 900px) {
+  body.ttrss_main {
+    #content-insert,
+    #content-insert > .post,
+    #content-insert .article-view {
+      margin-top: 0 !important;
+      padding-top: 0 !important;
+      border-top: 0 !important;
+    }
+
+    #content-insert .article-header.header,
+    #content-insert .post .header {
+      margin-top: 0 !important;
+      border-top: 0 !important;
+    }
+  }
+}
