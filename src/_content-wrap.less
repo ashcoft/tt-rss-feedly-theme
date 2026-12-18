@@ -664,6 +664,11 @@
       position: sticky;
       z-index: 1;
       top: 0;
+      // The pinned article header must be opaque: without a background the
+      // article body scrolls through it and the two overlap, which reads as the
+      // header obstructing the text. Theme-aware so every palette stays legible.
+      background: @default-bg;
+      box-shadow: 0 1px 0 var(--expanded-border-color, @border-default);
     }
     span.feed {
       pointer-events: none;
