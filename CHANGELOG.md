@@ -1,3 +1,11 @@
+## [4.7.10](https://github.com/ashcoft/tt-rss-feedly-theme/compare/v4.7.9...v4.7.10) (2026-12-20)
+
+### Bug Fixes
+
+* **content:** make the pinned article header opaque ([67def61](https://github.com/ashcoft/tt-rss-feedly-theme/commit/67def61c2f487268d0055730a4926cc9c3540f06))
+* **mobile:** keep the reading-pane toolbar flush under the main toolbar ([753025d](https://github.com/ashcoft/tt-rss-feedly-theme/commit/753025d3b979f548243b8c45504b2faa7055f6cf))
+* **release:** run the project's semantic-release instead of the action ([ebf5fb9](https://github.com/ashcoft/tt-rss-feedly-theme/commit/ebf5fb911b602337a0b0bf8c8fe91921c9f70be2))
+
 ## [4.7.9](https://github.com/ashcoft/tt-rss-feedly-theme/compare/v4.7.8...v4.7.9) (2026-12-10)
 
 ### Bug Fixes
