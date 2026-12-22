@@ -8,6 +8,10 @@ overrides:
   source-map-js: '>=1.2.2 <2'
   brace-expansion: '>=1.1.21 <6'
   'nx>minimatch': '11.0.20'
+  # GHSA-gvwc-5hr5-44p8: EXIF sub-IFD fan-out in probe-image-size <= 7.4.0
+  # blocks the event loop. It is an optional dependency of less; 7.5.0 is a
+  # patch on the same line.
+  'probe-image-size': '>=7.5.0 <8'
 
 minimumReleaseAgeExclude:
   - prettier@3.10.1
