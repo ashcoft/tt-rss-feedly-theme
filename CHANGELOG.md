@@ -1,3 +1,9 @@
+## [4.7.11](https://github.com/ashcoft/tt-rss-feedly-theme/compare/v4.7.10...v4.7.11) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** lift probe-image-size to 7.5.0 ([6a3c5b5](https://github.com/ashcoft/tt-rss-feedly-theme/commit/6a3c5b55d053abf894f3303eb4d8622cafc43a49))
+
 ## [4.7.10](https://github.com/ashcoft/tt-rss-feedly-theme/compare/v4.7.9...v4.7.10) (2026-12-20)
 
 ### Bug Fixes
