@@ -8,6 +8,9 @@ overrides:
   source-map-js: '>=1.2.2 <2'
   brace-expansion: '>=1.1.21 <6'
   'nx>minimatch': '11.0.27'
+  # CVE-2026-162207: superlinear mergeRows()/mergeKeys() CPU on a crafted glob,
+  # fixed in 11.0.25. Every consumer accepts the 11.x line.
+  'minimatch@>=11.0.0 <11.0.25': '11.0.31'
   # GHSA-gvwc-5hr5-44p8: EXIF sub-IFD fan-out in probe-image-size <= 7.4.0
   # blocks the event loop. It is an optional dependency of less; 7.5.0 is a
   # patch on the same line.
@@ -24,11 +27,9 @@ minimumReleaseAgeExclude:
   - stylelint@18.0.0
   - stylelint-config-property-sort-order-smacss@11.3.0
   - stylelint-config-property-sort-order-smacss@12.0.0
-  - minimatch@11.0.10
+  - minimatch@11.0.10 || 11.0.31
   - glob@15.0.2
-  - lint-staged@17.6.2
-  - lint-staged@17.6.3
-  - lint-staged@17.7.0
+  - lint-staged@17.6.2 || 17.6.3 || 17.7.0
   - semantic-release@26.0.0
   - nx@24.0.7
   - '@nx/nx-darwin-arm64@24.0.7'
@@ -44,4 +45,4 @@ minimumReleaseAgeExclude:
 allowBuilds:
   nx: true
 patchedDependencies:
-  minimatch@11.0.12: patches/minimatch@11.0.12.patch
+  minimatch@11.0.31: patches/minimatch@11.0.31.patch

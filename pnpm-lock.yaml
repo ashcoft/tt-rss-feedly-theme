@@ -190,10 +190,11 @@ overrides:
   source-map-js: '>=1.2.2 <2'
   brace-expansion: '>=1.1.21 <6'
   nx>minimatch: 11.0.27
+  minimatch@>=11.0.0 <11.0.25: 11.0.31
   probe-image-size: '>=7.5.0 <8'
 
 patchedDependencies:
-  minimatch@11.0.12: e7f36de94181294afa8eb167db8c7a8702675b38310d75ebfeb458071f847e81
+  minimatch@11.0.31: e7f36de94181294afa8eb167db8c7a8702675b38310d75ebfeb458071f847e81
 
 importers:
 
@@ -359,6 +360,9 @@ packages:
 
   '@isaacs/nonrecursive-glob-match@1.1.13':
     resolution: {integrity: sha512-ap2HdFYRGVOtvlEWco4U6rroKG8eFIjVCZPggbCBzctGQ/b/U6AFpfYiQazEkpo7aHxf6e7rJjjuRttbcgCylQ==}
+
+  '@isaacs/nonrecursive-glob-match@1.1.14':
+    resolution: {integrity: sha512-eqjzNmPw1AyLqUOgS+CPLPCYk05vmZ1yXZeUg+Mv0Fg2YTCtPWVT87/Mf9Ybmhdvp4MSpUQofsme45w6pj+p9Q==}
 
   '@jest/diff-sequences@30.3.0':
     resolution: {integrity: sha512-cG51MVnLq1ecVUaQ3fr6YuuAOitHK1S4WUJHnsPFE/quQr33ADUx1FfrTCpMCRxvy0Yr9BThKpDjSlcTi91tMA==}
@@ -1398,12 +1402,12 @@ packages:
     resolution: {integrity: sha512-vqiC06CuhBTUdZH+RYl8sFrL096vA45Ok5ISO6sE/Mr1jRbGH4Csnhi8f3wKVl7x8mO4Au7Ir9D3Oyv1VYMFJw==}
     engines: {node: '>=12'}
 
-  minimatch@11.0.12:
-    resolution: {integrity: sha512-dGyog28vhmnAFXZovYZ1g2HRZoWBXiVSkNSttBGkPU/1u33JN7ZX/iY+xsXbrDcTkkFfeG9kLrJ89IuHZvoxRg==}
-    engines: {node: 20 || >=22}
-
   minimatch@11.0.27:
     resolution: {integrity: sha512-HQaSFmoT5Cy7s1cXEk2XeYHHywac41rzs7TKboATQgUyaXmgEt+V+MEBknUdMkDTSaEdjUm4UPmOCrWUafR9/Q==}
+    engines: {node: 20 || >=22}
+
+  minimatch@11.0.31:
+    resolution: {integrity: sha512-0VVQGntbs5RFfnaw6ANgBB/l2Vxwxah4TK+yhXnTkpSpnQiBksd+msHqiZj3qhn3iTwZpFWTXZPfnOQCMTtcfA==}
     engines: {node: 20 || >=22}
 
   minimist@1.2.8:
@@ -2288,6 +2292,8 @@ snapshots:
 
   '@isaacs/nonrecursive-glob-match@1.1.13': {}
 
+  '@isaacs/nonrecursive-glob-match@1.1.14': {}
+
   '@jest/diff-sequences@30.3.0': {}
 
   '@napi-rs/wasm-runtime@1.2.7(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
@@ -2995,7 +3001,7 @@ snapshots:
 
   glob@15.0.3:
     dependencies:
-      minimatch: 11.0.12(patch_hash=e7f36de94181294afa8eb167db8c7a8702675b38310d75ebfeb458071f847e81)
+      minimatch: 11.0.31(patch_hash=e7f36de94181294afa8eb167db8c7a8702675b38310d75ebfeb458071f847e81)
       path-scurry: 4.1.0
 
   graceful-fs@4.2.10: {}
@@ -3301,14 +3307,14 @@ snapshots:
 
   mimic-fn@4.0.0: {}
 
-  minimatch@11.0.12(patch_hash=e7f36de94181294afa8eb167db8c7a8702675b38310d75ebfeb458071f847e81):
-    dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.0
-      brace-expansion: 5.0.12
-
   minimatch@11.0.27:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.13
+      brace-expansion: 5.0.12
+
+  minimatch@11.0.31(patch_hash=e7f36de94181294afa8eb167db8c7a8702675b38310d75ebfeb458071f847e81):
+    dependencies:
+      '@isaacs/nonrecursive-glob-match': 1.1.14
       brace-expansion: 5.0.12
 
   minimist@1.2.8: {}
