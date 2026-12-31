@@ -189,7 +189,7 @@ overrides:
   shell-quote: '>=1.11.0 <2'
   source-map-js: '>=1.2.2 <2'
   brace-expansion: '>=1.1.21 <6'
-  nx>minimatch: 11.0.27
+  nx>minimatch: 11.0.31
   minimatch: ^11.0.31
   glob: ^15.0.20
   '@isaacs/nonrecursive-glob-match': ^1.1.14
@@ -1398,10 +1398,6 @@ packages:
   mimic-fn@4.0.0:
     resolution: {integrity: sha512-vqiC06CuhBTUdZH+RYl8sFrL096vA45Ok5ISO6sE/Mr1jRbGH4Csnhi8f3wKVl7x8mO4Au7Ir9D3Oyv1VYMFJw==}
     engines: {node: '>=12'}
-
-  minimatch@11.0.27:
-    resolution: {integrity: sha512-HQaSFmoT5Cy7s1cXEk2XeYHHywac41rzs7TKboATQgUyaXmgEt+V+MEBknUdMkDTSaEdjUm4UPmOCrWUafR9/Q==}
-    engines: {node: 20 || >=22}
 
   minimatch@11.0.31:
     resolution: {integrity: sha512-0VVQGntbs5RFfnaw6ANgBB/l2Vxwxah4TK+yhXnTkpSpnQiBksd+msHqiZj3qhn3iTwZpFWTXZPfnOQCMTtcfA==}
@@ -3300,11 +3296,6 @@ snapshots:
 
   mimic-fn@4.0.0: {}
 
-  minimatch@11.0.27:
-    dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.14
-      brace-expansion: 5.0.12
-
   minimatch@11.0.31(patch_hash=4034929de8d965b1e041160c6c7a9f35ab9281d6449b12d4192a36faff6c658c):
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.14
@@ -3429,7 +3420,7 @@ snapshots:
       json5: 2.2.3
       jsonc-parser: 3.3.1
       lines-and-columns: 2.0.3
-      minimatch: 11.0.27
+      minimatch: 11.0.31(patch_hash=4034929de8d965b1e041160c6c7a9f35ab9281d6449b12d4192a36faff6c658c)
       minimist: 1.2.8
       npm-run-path: 4.0.1
       once: 1.4.0
