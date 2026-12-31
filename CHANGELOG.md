@@ -1,3 +1,9 @@
+## [4.7.12](https://github.com/ashcoft/tt-rss-feedly-theme/compare/v4.7.11...v4.7.12) (2026-12-31)
+
+### Bug Fixes
+
+* **deps:** raise minimatch, glob, glob-match and js-yaml pins ([#266](https://github.com/ashcoft/tt-rss-feedly-theme/issues/266)) ([fbb9eb4](https://github.com/ashcoft/tt-rss-feedly-theme/commit/fbb9eb44085a6175c2825cafdff3af42a0d8f4c1))
+
 ## [4.7.11](https://github.com/ashcoft/tt-rss-feedly-theme/compare/v4.7.10...v4.7.11) (2026-12-22)
 
 ### Bug Fixes
