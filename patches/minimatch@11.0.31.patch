@@ -1,8 +1,7 @@
 diff --git a/dist/commonjs/index.js b/dist/commonjs/index.js
-index 8e1a2b9..f494df4 100644
 --- a/dist/commonjs/index.js
 +++ b/dist/commonjs/index.js
-@@ -1879,4 +1879,16 @@ Object.defineProperty(exports, "unescape", { enumerable: true, get: function ()
+@@ -2079,4 +2079,16 @@
  exports.minimatch.Minimatch = Minimatch;
  exports.minimatch.escape = escape_js_1.escape;
  exports.minimatch.unescape = unescape_js_1.unescape;
@@ -21,14 +20,15 @@ index 8e1a2b9..f494df4 100644
  //# sourceMappingURL=index.js.map
 \ No newline at end of file
 diff --git a/dist/esm/index.js b/dist/esm/index.js
-index f764d44..527f7d5 100644
 --- a/dist/esm/index.js
 +++ b/dist/esm/index.js
-@@ -1868,4 +1868,14 @@ export { unescape } from './unescape.js';
+@@ -2068,4 +2068,16 @@
  minimatch.Minimatch = Minimatch;
  minimatch.escape = escape;
  minimatch.unescape = unescape;
-+// Restore the makeRe() helper removed in minimatch 11 (see commonjs build).
++// Restore the makeRe() helper removed in minimatch 11. Consumers such as nx
++// 24.x still call it and expect a RegExp-like object with a .test() method.
++// Built on the stable public Minimatch API so it survives 11.x internals.
 +minimatch.makeRe = function (pattern, options) {
 +    try {
 +        const mm = new Minimatch(pattern, options);

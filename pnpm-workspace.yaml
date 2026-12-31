@@ -8,10 +8,22 @@ overrides:
   source-map-js: '>=1.2.2 <2'
   brace-expansion: '>=1.1.21 <6'
   'nx>minimatch': '11.0.27'
+  # Security: minimatch < 11.0.25 (GHSA-p9q2-3w37-w9wr, GHSA-g3hv-75wg-m249,
+  # GHSA-69rp-mmxg-f33g, GHSA-x3pc-7mcg-p4r2). The nx-scoped pin above keeps
+  # nx on its own line; this covers every other consumer.
+  minimatch: '^11.0.31'
+  # Security: glob < 15.0.14 (GHSA-w4g8-mp59-hhc3, GHSA-ph72-6qx5-m2gq,
+  # GHSA-3g3m-2fjr-6pw4).
+  glob: '^15.0.20'
+  # Security: the glob-matching DFA cache helper behind minimatch 11.1x.
+  '@isaacs/nonrecursive-glob-match': '^1.1.14'
   # GHSA-gvwc-5hr5-44p8: EXIF sub-IFD fan-out in probe-image-size <= 7.4.0
   # blocks the event loop. It is an optional dependency of less; 7.5.0 is a
   # patch on the same line.
   'probe-image-size': '>=7.5.0 <8'
+  # Security: js-yaml 4.x < 4.3.3 is affected. Scoped to the 4.x line so the
+  # 4.x consumers stay on 4.x instead of being lifted to a 5.x major.
+  'js-yaml@^4': '4.3.3'
 
 minimumReleaseAgeExclude:
   - prettier@3.10.1
@@ -44,4 +56,4 @@ minimumReleaseAgeExclude:
 allowBuilds:
   nx: true
 patchedDependencies:
-  minimatch@11.0.12: patches/minimatch@11.0.12.patch
+  minimatch@11.0.31: patches/minimatch@11.0.31.patch
